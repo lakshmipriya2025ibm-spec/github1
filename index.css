@@ -1,0 +1,23 @@
+div{
+	margin: 2px;
+width: 1200px;
+}
+body{
+	text-align: center;
+	padding: 30px;
+	font-family: arial;
+	font-size: 20px;
+	color: white;
+	background-color: black;
+}
+.div class{
+	cursor: pointer;
+ border-radius: dashed;
+ outline-width: 10px;
+}
+.button {
+	padding: 12px;
+	margin: 8px 4px;
+	color: white;
+	background-color: black;
+}
